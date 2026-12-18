@@ -117,6 +117,5 @@ int main()
     gross = basic + hra + da;
     cout << "HRA = " << hra << endl;
     cout << "DA = " << da << endl;
-}
     cout << "Gross Salary = " << gross;
 }
